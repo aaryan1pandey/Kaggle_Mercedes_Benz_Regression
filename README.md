@@ -1,38 +1,75 @@
 # Mercedes-Benz Greener Manufacturing – Kaggle Competition
 
-This repository contains my machine learning solution for the **Mercedes-Benz Greener Manufacturing** Kaggle competition.  
-The goal of the challenge is to **reduce the testing time** for customized Mercedes-Benz cars by predicting how long each configuration will take to pass the test bench.
+This repository contains my machine learning solution for the **Mercedes-Benz Greener Manufacturing** Kaggle competition. The goal of the competition is to predict the testing time of customized Mercedes-Benz cars and help reduce unnecessary testing time.
 
 ## 🏭 Competition Background
 
-Mercedes-Benz is one of the world leaders in automotive innovation, safety systems, and premium car manufacturing.  
-Every customized vehicle configuration must pass a series of tests before being approved.  
-Because there are thousands of possible feature combinations, testing is slow and computationally expensive — contributing to higher CO₂ emissions.
+Mercedes-Benz vehicles can have many different feature combinations, and each configuration needs to go through a testing process before approval. The competition provides a high-dimensional dataset containing different combinations of vehicle features.
 
-To help optimize this system, the competition provides a high-dimensional dataset representing different permutations of car features.  
-The goal is to build an algorithm that can **predict the testing time** (`y`), reducing unnecessary delays and making manufacturing greener.
+The objective is to build a regression model that can predict the testing time (`y`) for each configuration.
 
 ---
 
 ## 🎯 Objective
 
-- Build a regression model that predicts the **time a car takes to pass testing**.
-- Handle **high-dimensional sparse data** (curse of dimensionality).
-- Improve prediction accuracy using feature engineering and advanced ML algorithms.
+* Build a regression model to predict vehicle testing time.
+* Handle high-dimensional categorical features.
+* Perform data preprocessing and feature encoding.
+* Evaluate the model using a train-validation split.
+* Analyze model performance and prediction errors.
 
 ---
 
 ## 📊 Evaluation Metric
 
-The competition uses the **R² (coefficient of determination)** metric:
+The competition uses the **R² (coefficient of determination)** metric to evaluate model performance.
 
-\[
-R^2 = 1 - \frac{SS_{res}}{SS_{tot}}
-\]
-
-A perfect score is **1.0**.
+A score closer to **1.0** indicates better predictive performance.
 
 ---
 
-## 🗂 Project Structure
+## 🤖 Model & Results
 
+I implemented a **Linear Regression** model using a **75/25 train-validation split**.
+
+* **Training R²:** ~0.54
+* **Validation R²:** ~0.54
+
+The similar scores on the training and validation datasets indicate consistent model performance.
+
+---
+
+## 🛠️ Technologies & Techniques
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Linear Regression
+* Data Preprocessing
+* Feature Encoding
+* Train-Validation Split
+* R² Evaluation
+* Error Analysis
+
+---
+
+## 📁 Project Structure
+
+```text
+Kaggle_Mercedes_Benz_Regression/
+│
+├── data/
+├── notebooks/
+├── src/
+├── README.md
+└── ...
+```
+
+---
+
+## 📌 Key Takeaway
+
+This project helped me understand how regression models can be applied to high-dimensional datasets and how preprocessing, feature encoding, and validation affect model performance.
+
+**Project:** Mercedes-Benz Greener Manufacturing – Regression Modeling
